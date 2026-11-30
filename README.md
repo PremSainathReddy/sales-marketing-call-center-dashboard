@@ -152,8 +152,8 @@ See which states customers call from, switch between Morning, Afternoon and Even
 
 ### 1. Download the repository
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/PremSainathReddy/sales-marketing-call-center-dashboard.git.
+cd sales-marketing-call-center-dashboard
 ```
 Or click **Code → Download ZIP** on GitHub.
 
@@ -206,7 +206,7 @@ This project is for educational and portfolio purposes. All figures come from a 
 **Mallavalla Prem Sainath Reddy**
 B.Tech CSE, G. Pullaiah College of Engineering and Technology
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- GitHub: [@PremSainathReddy](https://github.com/PremSainathReddy)
+- LinkedIn: [thisdataguy](https://linkedin.com/in/thisdataguy)
 
 ⭐ If you found this project useful, consider giving it a star!
